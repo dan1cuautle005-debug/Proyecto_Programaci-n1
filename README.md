@@ -9,6 +9,7 @@ Proyecto final de programación sobre interfaces gráficas. Consiste en un juego
     * Límite de 5 segundos por pregunta.
     * Sistema de 5 vidas; el juego descuenta una vida por fallo o por tiempo agotado.
 * **Resultados:** Al finalizar, el programa muestra el puntaje total y el tiempo transcurrido utilizando `time.time()`.
+<img width="364" height="176" alt="Captura de pantalla 2026-06-29 165416" src="https://github.com/user-attachments/assets/fc74295d-884b-4c65-8306-4d734ed2acce" />
 
 ## Cómo ejecutar el programa
 1. Asegúrate de tener instalado Python en tu computadora.
